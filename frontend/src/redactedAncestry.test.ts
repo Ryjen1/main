@@ -33,7 +33,6 @@ const publishedManifest = {
   skipped: [] as string[],
 }
 
-
 const witness: RedactedAncestryWitness = {
   parent_hash_hi: '1',
   parent_hash_lo: '1',
